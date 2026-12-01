@@ -5,24 +5,27 @@ Proyek **Ujian Tengah Semester (UTS)** mata kuliah Pemrograman Berbasis Platform
 - **Nama:** Fatihatul Ikrimah
 - **NIM:** 240511136
 - **Kelas:** TI24D
+- **Dosen Pengampu:** Dr. Sugiyanto, M.Kom.
+- **Live Demo (GitHub Pages):** https://fatihatulikrimah41-lgtm.github.io/UTS-pertemuan-8_Fatihatul-ikrimah_240511136/
 
 ## Fitur Utama
 - **Create, Read, Update, Delete (4 operasi CRUD lengkap)** koleksi buku tersimpan permanen di MongoDB Atlas (`pbp_uts_db`).
-- Dashboard ringkasan progres membaca (4 kartu KPI + *progress bar*).
-- Tab kategori, pencarian judul/penulis *case-insensitive*, dan filter status baca.
-- 5 komponen React modular (`Navbar`, `BookForm` modal, `BookFilter`, `BookList`, `BookCard` dengan gambar sampul buku asli) + layanan `fetch` (`src/services/bookApi.js`).
-- Tata letak responsif *mobile-first* (1 kolom Mobile `375px`, 2 kolom Tablet `640px+`, 3 kolom Desktop `1024px+`).
+- **Dashboard 4 KPI & Progress Bar** (*Total Koleksi*, *Sedang Dibaca*, *Selesai Dibaca*, *Target Selesai %*).
+- **Pencarian real-time** judul/penulis *case-insensitive*, tab filter kategori, dan filter status baca.
+- **5 komponen React modular** (`Navbar`, `BookForm` modal dialog *backdrop blur*, `BookFilter`, `BookList`, `BookCard` dengan gambar sampul buku asli) + layanan `fetch` (`src/services/bookApi.js`).
+- **Desain editorial responsif (*mobile-first*)** untuk mobile (`375px`), tablet (`640px+`), dan desktop (`1024px+`).
+- **Auto-Deploy GitHub Pages** via GitHub Actions (`.github/workflows/deploy-pages.yml`).
 
-## Cara Install & Menjalankan
+## Cara Install & Menjalankan (Lokal Full-Stack)
 
-### 1. Backend (`Express + MongoDB`)
-Salin `backend/.env.example` menjadi `backend/.env`, isi `MONGODB_URI`, lalu jalankan:
+### 1. Backend (`Express + MongoDB Atlas`)
 ```bash
 cd backend
+cp .env.example .env   # Isi MONGODB_URI MongoDB Atlas Anda
 npm install
 npm run dev
 ```
-Backend berjalan di `http://localhost:5000`.
+Berjalan di `http://localhost:5000`.
 
 ### 2. Frontend (`React + Vite`)
 ```bash
